@@ -4,7 +4,7 @@ export const CFG={
   endpoint:'',                            // optional: Formspree/Web3Forms link to receive messages
   user:'netoddity-admin',
   salt:'J4NCc3KMVdWLo3mCA1SKHw==',
-  hash:'PAYzBfWmKvwmiAOFjcnYar04g4wSCIeoUzWpwbcHUuI=',
+  hash:'K5FoCXgtGlusPQaWekhmG3eNA3xpRI0sk3yEc7e+HWs=',
   it:150000,
   gh:{owner:'ChoiceBetween',repo:'NetOddity',branch:'main'}    // your public GitHub repo (articles are read from here)
 }
