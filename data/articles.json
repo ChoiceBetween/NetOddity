@@ -22,21 +22,6 @@
     }
    ],
    "related": true
-  },
-  {
-   "id": "switching-checklist-2",
-   "title": "A short checklist before switching to a smaller brand",
-   "date": "2026-12-03T09:00:00.000Z",
-   "img": "",
-   "related": true,
-   "note": "Run any new tool alongside your current one for a week before you let go of the old setup.",
-   "body": "<p>Moving away from a well-known product feels bold until something breaks on a Friday evening. A little preparation keeps the experiment cheap.</p><h2>Before you move</h2><p>Export your data first and open the file yourself. Read the refund and cancellation terms. Find out who actually answers when something goes wrong, and how fast.</p><h2>After you move</h2><p>Give it two weeks of normal use. If you keep reaching for the old tool, that tells you something honest about the switch.</p>",
-   "faqs": [
-    {
-     "q": "How long should a trial last?",
-     "a": "Two weeks of real daily use is enough to see whether it fits."
-    }
-   ]
   }
  ]
 }
