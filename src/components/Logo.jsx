@@ -1,0 +1,1 @@
+export default function Logo(){return <svg viewBox="0 0 40 40" aria-hidden="true">{[0,1,2,3,4].map(k=>{const a=(k*72+18)*Math.PI/180;return <circle key={k} cx={20+12*Math.cos(a)} cy={20+12*Math.sin(a)} r="3.6" fill="currentColor"/>})}<circle cx="33" cy="7" r="5.6" fill="#F5B700"/><circle cx="20" cy="20" r="2" fill="#2BA88A"/></svg>}

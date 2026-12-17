@@ -1,0 +1,38 @@
+{
+ "articles": [
+  {
+   "id": "beyond-the-top-three-1",
+   "title": "Beyond the top three: how to find options nobody lists",
+   "date": "2026-12-10T09:00:00.000Z",
+   "img": "",
+   "related": true,
+   "note": "Keep a running list of every name you find, even the ones that look too small. Most of the useful comparisons start there.",
+   "body": "<p>Search any category and the same three or four names fill the first page. They are not always the best fit, they are just the best known. If you only compare what search results hand you, you are comparing marketing budgets.</p><h2>Start from the problem, not the brand</h2><p>Write down the one job you need done and search for that phrase on its own. Add words like <i>alternative</i>, <i>independent</i> or <i>small team</i>. Forums, community threads and niche newsletters tend to surface names that review sites skip.</p><blockquote>A smaller brand often answers its own support emails.</blockquote><h2>Check three things before you commit</h2><p>Look at how long the product has existed, how recently it was updated, and whether real customers are talking about it somewhere other than the brand's own site.</p>",
+   "faqs": [
+    {
+     "q": "Are lesser-known options risky?",
+     "a": "They can be, which is why checking age, updates and customer talk matters. Smaller does not mean worse, but it does mean you should look closer."
+    },
+    {
+     "q": "Do you get paid to feature a brand?",
+     "a": "No. NetOddity picks are chosen by us, and we say so plainly if that ever changes."
+    }
+   ]
+  },
+  {
+   "id": "switching-checklist-2",
+   "title": "A short checklist before switching to a smaller brand",
+   "date": "2026-12-03T09:00:00.000Z",
+   "img": "",
+   "related": true,
+   "note": "Run any new tool alongside your current one for a week before you let go of the old setup.",
+   "body": "<p>Moving away from a well-known product feels bold until something breaks on a Friday evening. A little preparation keeps the experiment cheap.</p><h2>Before you move</h2><p>Export your data first and open the file yourself. Read the refund and cancellation terms. Find out who actually answers when something goes wrong, and how fast.</p><h2>After you move</h2><p>Give it two weeks of normal use. If you keep reaching for the old tool, that tells you something honest about the switch.</p>",
+   "faqs": [
+    {
+     "q": "How long should a trial last?",
+     "a": "Two weeks of real daily use is enough to see whether it fits."
+    }
+   ]
+  }
+ ]
+}
