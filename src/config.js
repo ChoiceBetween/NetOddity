@@ -6,5 +6,5 @@ export const CFG={
   salt:'J4NCc3KMVdWLo3mCA1SKHw==',
   hash:'PAYzBfWmKvwmiAOFjcnYar04g4wSCIeoUzWpwbcHUuI=',
   it:150000,
-  gh:{owner:'',repo:'',branch:'main'}    // your public GitHub repo (articles are read from here)
+  gh:{owner:'ChoiceBetween',repo:'NetOddity',branch:'main'}    // your public GitHub repo (articles are read from here)
 }
