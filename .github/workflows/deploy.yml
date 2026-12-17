@@ -1,0 +1,49 @@
+name: Deploy to MakeMySiteLive
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/**'
+      - 'uploads/**'
+  workflow_dispatch:
+concurrency:
+  group: mmsl
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build
+        run: |
+          rm -rf node_modules
+          npm install
+          npm run build
+          printf 'User-agent: *\nAllow: /\nDisallow: /admin/\n' > dist/robots.txt
+          cp dist/index.html dist/404.html
+          cd dist && zip -qr ../site.zip . && cd ..
+          unzip -l site.zip | grep -q ' index.html$'
+      - name: Deploy
+        env:
+          KEY: ${{ secrets.MMSL_API_KEY }}
+          SITE_ID: ${{ secrets.MMSL_SITE_ID }}
+        run: |
+          KEY=$(printf '%s' "$KEY" | tr -d '[:space:]')
+          SITE_ID=$(printf '%s' "$SITE_ID" | tr -d '[:space:]')
+          echo "Key length: ${#KEY}"
+          echo "Your sites:"
+          curl -sS -H "Authorization: Bearer $KEY" https://www.makemysitelive.com/v1/sites
+          echo
+          code=$(curl -sS -o resp.txt -w '%{http_code}' -X POST \
+            -H "Authorization: Bearer $KEY" \
+            -H "Content-Type: application/zip" \
+            -H "X-File-Name: site.zip" \
+            --data-binary @site.zip \
+            "https://www.makemysitelive.com/v1/sites/$SITE_ID/deploy")
+          echo "HTTP $code"
+          cat resp.txt
+          echo
+          [ "$code" -lt 300 ]
