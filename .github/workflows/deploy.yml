@@ -29,7 +29,7 @@ jobs:
       - name: Deploy
         env:
           KEY: ${{ secrets.MMSL_API_KEY }}
-          SITE_ID: ${{ secrets.MMSL_SITE_ID }}
+          SITE_ID: cmxrg6yob00jqlts6x2pg7zsgcmxrg6yob00jqlts6x2pg7zsg
         run: |
           KEY=$(printf '%s' "$KEY" | tr -d '[:space:]')
           SITE_ID=$(printf '%s' "$SITE_ID" | tr -d '[:space:]')
